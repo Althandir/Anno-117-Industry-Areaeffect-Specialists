@@ -412,17 +412,17 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-        <Text>Decima Rima, Artifex Fragilis</Text>
+        <Text>Decima Firma, Artifex Superfesta</Text>
         <LineId>1600000671</LineId> <!-- <GUID>1600000671</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-        <Text>"Wie soll ich denn mehr Glas verkaufen, wenn es nie kaputt geht?" &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+        <Text>Sie wirft ihre Gläser zur Qualitätskontrolle gegen die Stadtmauer. Die Händler hassen sie dafür, weil niemand mehr Nachschub kauft. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
         <LineId>1600000672</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-        <Text>Tabernas sind ihre neuen Hauptkunden. (10x Taberna auf Insel)</Text>
+        <Text>Erst wenn genug Gold im Lager liegt, verrät sie den Trick für ihr unzerstörbares Glas. (350 Golderz im Insellager)</Text>
         <LineId>1600000673</LineId>
       </Text>
     </ModOp>

@@ -412,17 +412,17 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-        <Text>Decima Rima, Artifex Fragilis</Text>
+        <Text>Decima Firma, Artifex Superfesta</Text>
         <LineId>1600000671</LineId> <!-- <GUID>1600000671</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-        <Text>"How am I supposed to sell more glass if it never breaks?" &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+        <Text>She hurls her glasses against the city wall as a form of quality control. The merchants hate her for it, because no one buys replacements anymore. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
         <LineId>1600000672</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-        <Text>Taverns are her new main customers. (10x Taverns on Island)</Text>
+        <Text>Only when there is enough gold in the storage will she reveal the trick behind her indestructible glass. (350 Goldore in Storage)</Text>
         <LineId>1600000673</LineId>
       </Text>
     </ModOp>
