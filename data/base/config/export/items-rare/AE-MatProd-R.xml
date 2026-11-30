@@ -64,6 +64,12 @@
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
+          <FactoryUpgrade>
+            <ProductivityUpgrade>
+              <Value>-25</Value>
+              <Percental>1</Percental>
+            </ProductivityUpgrade>
+          </FactoryUpgrade>
         </Values>
       </Asset>
     </ModOp>
@@ -116,7 +122,7 @@
             <AdditionalAttributes>
               <FireSafety>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>2</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </FireSafety>
