@@ -21,7 +21,7 @@
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>41811</GUID>
+                <GUID>159710</GUID>
               </Item>
               <Item>
                 <GUID>3138</GUID>
@@ -69,6 +69,12 @@
             <SourceCategory>Item</SourceCategory>
             <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
           </Buff>
+          <FactoryUpgrade>
+            <ProductivityUpgrade>
+              <Value>15</Value>
+              <Percental>1</Percental>
+            </ProductivityUpgrade>
+          </FactoryUpgrade>
         </Values>
       </Asset>
     </ModOp>
@@ -145,3 +151,4 @@
   </Group>
 
 </ModOps>
+
