@@ -53,7 +53,7 @@
 
     <Include File="items-legendary/AE-HairWig-L.xml" />
     <Include File="items-legendary/AE-Lounger-L.xml" />
-    <Include File="items-legendary/AE-Lyres-L.xml" />
+    <Include File="items-legendary/AE-LyresSistrum-L.xml" />
     <Include File="items-legendary/AE-Mirror-L.xml" />
     <Include File="items-legendary/AE-Oyster-L.xml" />
     <Include File="items-legendary/AE-PeltHatPil-L.xml" />
@@ -62,7 +62,7 @@
     <Include File="items-legendary/AE-RoastMeatPlate-L.xml" />
     <Include File="items-legendary/AE-Sandals-L.xml" />
     <Include File="items-legendary/AE-Soap-L.xml" />
-    <Include File="items-legendary/AE-TogaTr-L.xml" />
+    <Include File="items-legendary/AE-TogaTrShen-L.xml" />
     <Include File="items-legendary/AE-Tunics-L.xml" />
     <Include File="items-legendary/AE-WaxScribe-L.xml" />
     <Include File="items-legendary/AE-Wine-L.xml" />

@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600000635</GUID>
-            <Name>Specialist AE-TogaTr-L</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_m_AE-TogaTr-L.png</IconFilename>
+            <Name>Specialist AE-TogaTrShen-L</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
             <InfoDescription>1600000636</InfoDescription>
           </Standard>
           <Effect>
@@ -25,6 +25,9 @@
               </Item>
               <Item>
                 <GUID>5608</GUID>
+              </Item>
+              <Item>
+                <GUID>152648</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -102,8 +105,8 @@
         <Values>
           <Standard>
             <GUID>1600000636</GUID>
-            <Name>Specialist AE-TogaTr-L BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_m_AE-TogaTr-L.png</IconFilename>
+            <Name>Specialist AE-TogaTrShen-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000635</OasisId>
@@ -130,6 +133,10 @@
                 <ProvidedNeedProduct>2158</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
         </Values>
@@ -142,8 +149,8 @@
         <Values>
           <Standard>
             <GUID>1600000637</GUID>
-            <Name>Specialist AE-TogaTr-L FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_m_AE-TogaTr-L.png</IconFilename>
+            <Name>Specialist AE-TogaTrShen-L FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -174,8 +181,8 @@
         <Values>
           <Standard>
             <GUID>1600000638</GUID>
-            <Name>Specialist AE-TogaTr-L FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_m_AE-TogaTr-L.png</IconFilename>
+            <Name>Specialist AE-TogaTrShen-L FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000635</OasisId>
@@ -204,7 +211,11 @@
               </Item>
               <Item>
                 <ProvidedNeedProduct>2158</ProvidedNeedProduct>
-                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
@@ -224,8 +235,8 @@
         <Values>
           <Standard>
             <GUID>1600000639</GUID>
-            <Name>Specialist AE-TogaTr-L Boosted BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_m_AE-TogaTr-L.png</IconFilename>
+            <Name>Specialist AE-TogaTrShen-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000635</OasisId>
@@ -252,6 +263,10 @@
                 <ProvidedNeedProduct>2158</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
         </Values>
@@ -264,8 +279,8 @@
         <Values>
           <Standard>
             <GUID>1600000640</GUID>
-            <Name>Specialist AE-TogaTr-L Boosted FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_m_AE-TogaTr-L.png</IconFilename>
+            <Name>Specialist AE-TogaTrShen-L Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -296,8 +311,8 @@
         <Values>
           <Standard>
             <GUID>1600000641</GUID>
-            <Name>Specialist AE-TogaTr-L Boosted FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_m_AE-TogaTr-L.png</IconFilename>
+            <Name>Specialist AE-TogaTrShen-L Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000635</OasisId>
@@ -328,6 +343,10 @@
                 <ProvidedNeedProduct>2158</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
           <Buff>
@@ -339,3 +358,5 @@
   </Group>
 
 </ModOps>
+
+

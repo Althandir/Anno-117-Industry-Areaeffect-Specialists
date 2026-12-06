@@ -183,20 +183,20 @@
       <LineId>1600000426</LineId>
     </Text>
 
-    <!-- Specialist AE-Lyres-L -->
+    <!-- Specialist AE-LyresSistrum-L -->
     <!-- Title -->
     <Text>
-      <Text>He-Ma-Te, Inspirierende Lyrenmacherin</Text>
+      <Text>He-Ma-Te, Inspirierende Musikerin</Text>
       <LineId>1600000432</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Der Ton ihrer Lyren inspiriert alle Zuhörer zu neuen Innovativen. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <Text>Die Töne ihrer Musik inspirieren alle Zuhörer zu neuen Innovativen. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
       <LineId>1600000433</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Will Teil eines Lyren-Collegia sein. (8x Lyrenmacher auf Insel)</Text>
+      <Text>Liebt eine weiche Umgebung. (500x Polster im Lager)</Text>
       <LineId>1600000434</LineId>
     </Text>
 
@@ -251,7 +251,7 @@
       <LineId>1600000630</LineId>
     </Text>
 
-    <!-- Specialist AE-TogaTr-L -->
+    <!-- Specialist AE-TogaTrShen-L -->
     <!-- Title -->
     <Text>
       <Text>Vercanomagus, Kreativer Schneider</Text>

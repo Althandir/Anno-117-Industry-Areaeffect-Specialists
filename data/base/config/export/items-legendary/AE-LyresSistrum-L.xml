@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600000432</GUID>
-            <Name>Specialist AE-Lyres-L</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <Name>Specialist AE-LyresSistrum-L</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-LyresSistrum-L.png</IconFilename>
             <InfoDescription>1600000433</InfoDescription>
           </Standard>
           <Effect>
@@ -22,6 +22,9 @@
             <Targets> <!-- Targets of Buff -->
               <Item>
                 <GUID>4832</GUID>
+              </Item>
+              <Item>
+                <GUID>152732</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -40,38 +43,25 @@
           </Text>
 
           <ItemWithBoost>
+            <!-- Condition 1 - 500 Cushions in Storage -->
             <BoostCondition>
               <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
               <Values>
                 <PreConditionList>
-                  <!-- Condition 1 - 8x Lyre Maker on Island -->
                   <Condition>
-                    <Template>ConditionObjectCount</Template>
+                    <Template>ConditionPlayerCounter</Template>
                     <Values>
                       <Condition/>
-                      <ConditionObjectCount>
-                        <Amount>8</Amount>
-                      </ConditionObjectCount>
-                      <ObjectFilter>
-                        <ObjectGUID>4832</ObjectGUID>
-                        <ObjectLocations>
-                          <Template>LocationFilter</Template>
-                          <Values>
-                            <LocationFilter>
-                              <ObjectLocations>
-                                <ObjectFilter>
-                                  <Template>ObjectFilter</Template>
-                                  <Values>
-                                    <ObjectFilter>
-                                      <UseContextObjects>1</UseContextObjects>
-                                    </ObjectFilter>
-                                  </Values>
-                                </ObjectFilter>
-                              </ObjectLocations>
-                            </LocationFilter>
-                          </Values>
-                        </ObjectLocations>
-                      </ObjectFilter>
+                      <ConditionPlayerCounter>
+                        <PlayerCounter>GoodsInStock</PlayerCounter>
+                        <Context>8562</Context>
+                        <CounterAmount>500</CounterAmount>
+                        <CounterScope>Area</CounterScope>
+                      </ConditionPlayerCounter>
+                      <ConditionLocationProps/>
+                      <ConditionCounterProps/>
+                      <ConditionPropsComparable/>
+                      <ConditionPropsExaminableObjects/>
                     </Values>
                   </Condition>
                 </PreConditionList>
@@ -99,8 +89,8 @@
         <Values>
           <Standard>
             <GUID>1600000433</GUID>
-            <Name>Specialist AE-Lyres-L BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <Name>Specialist AE-LyresSistrum-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-LyresSistrum-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000432</OasisId>
@@ -135,8 +125,8 @@
         <Values>
           <Standard>
             <GUID>1600000434</GUID>
-            <Name>Specialist AE-Lyres-L FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <Name>Specialist AE-LyresSistrum-L FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-LyresSistrum-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -167,8 +157,8 @@
         <Values>
           <Standard>
             <GUID>1600000435</GUID>
-            <Name>Specialist AE-Lyres-L FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <Name>Specialist AE-LyresSistrum-L FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-LyresSistrum-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000432</OasisId>
@@ -213,8 +203,8 @@
         <Values>
           <Standard>
             <GUID>1600000436</GUID>
-            <Name>Specialist AE-Lyres-L Boosted BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <Name>Specialist AE-LyresSistrum-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-LyresSistrum-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000432</OasisId>
@@ -249,8 +239,8 @@
         <Values>
           <Standard>
             <GUID>1600000437</GUID>
-            <Name>Specialist AE-Lyres-L Boosted FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <Name>Specialist AE-LyresSistrum-L Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-LyresSistrum-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -281,8 +271,8 @@
         <Values>
           <Standard>
             <GUID>1600000438</GUID>
-            <Name>Specialist AE-Lyres-L Boosted FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <Name>Specialist AE-LyresSistrum-L Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-LyresSistrum-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000432</OasisId>
