@@ -35,6 +35,7 @@
   <!-- Epic Specialists -->
   <Group>
     <Include File="items-epic/AE-Fuel-Stack-E.xml" />
+    <Include File="items-epic/AE-Goose-E.xml" />
   </Group>
 
   <!-- Legendary Specialists -->

@@ -709,6 +709,19 @@
       <Text>Verläuft sich oft und nutzt deshalb Statuen zur Orientierung. (25 Statuen auf Insel)</Text>
       <LineId>1600001196</LineId>
     </Text>
+
+    <!-- Specialist AE-Goose-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Determined Stuffer</Text>
+      <LineId>1600001290</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Noch ein weiteres *quack* - Und ich stopf dir dein Maul!" &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001291</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
 
