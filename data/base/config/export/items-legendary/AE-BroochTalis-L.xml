@@ -3,12 +3,12 @@
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
-        <Template>Item</Template>
+        <Template>ItemWithBoost</Template>
         <Values>
           <Standard>
             <GUID>1600000420</GUID>
-            <Name>Specialist AE-Brooch-L</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_nb_AE-Brooch-L.png</IconFilename>
+            <Name>Specialist AE-BroochTalis-L</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-BroochTalis-L.png</IconFilename>
             <InfoDescription>1600000421</InfoDescription>
           </Standard>
           <Effect>
@@ -22,6 +22,9 @@
             <Targets> <!-- Targets of Buff -->
               <Item>
                 <GUID>5605</GUID>
+              </Item>
+              <Item>
+                <GUID>152730</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -38,7 +41,6 @@
           <Text>
             <OasisId>1600000420</OasisId>
           </Text>
-
 
           <ItemWithBoost>
             <!-- Condition - min. 300 Silver (NOT ORE) in Storage -->
@@ -73,7 +75,6 @@
             <BoostHint>1600000422</BoostHint>
           </ItemWithBoost>
 
-
         </Values>
       </Asset>
     </ModOp>
@@ -88,8 +89,8 @@
         <Values>
           <Standard>
             <GUID>1600000421</GUID>
-            <Name>Specialist AE-Brooch-L BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_nb_AE-Brooch-L.png</IconFilename>
+            <Name>Specialist AE-BroochTalis-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-BroochTalis-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000420</OasisId>
@@ -112,6 +113,10 @@
                 <ProvidedNeedProduct>2156</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151699</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
         </Values>
@@ -124,8 +129,8 @@
         <Values>
           <Standard>
             <GUID>1600000422</GUID>
-            <Name>Specialist AE-Brooch-L FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_nb_AE-Brooch-L.png</IconFilename>
+            <Name>Specialist AE-BroochTalis-L FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-BroochTalis-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -156,8 +161,8 @@
         <Values>
           <Standard>
             <GUID>1600000423</GUID>
-            <Name>Specialist AE-Brooch-L FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_nb_AE-Brooch-L.png</IconFilename>
+            <Name>Specialist AE-BroochTalis-L FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-BroochTalis-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000420</OasisId>
@@ -184,6 +189,10 @@
                 <ProvidedNeedProduct>2156</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151699</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
           <Buff>
@@ -202,8 +211,8 @@
         <Values>
           <Standard>
             <GUID>1600000299</GUID>
-            <Name>Specialist AE-Brooch-L Boosted BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_nb_AE-Brooch-L.png</IconFilename>
+            <Name>Specialist AE-BroochTalis-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-BroochTalis-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000420</OasisId>
@@ -226,6 +235,10 @@
                 <ProvidedNeedProduct>2156</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151699</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
         </Values>
@@ -238,8 +251,8 @@
         <Values>
           <Standard>
             <GUID>1600000300</GUID>
-            <Name>Specialist AE-Brooch-L Boosted FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_nb_AE-Brooch-L.png</IconFilename>
+            <Name>Specialist AE-BroochTalis-L Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-BroochTalis-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -270,8 +283,8 @@
         <Values>
           <Standard>
             <GUID>1600000301</GUID>
-            <Name>Specialist AE-Brooch-L Boosted FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/c_nb_AE-Brooch-L.png</IconFilename>
+            <Name>Specialist AE-BroochTalis-L Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-BroochTalis-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000420</OasisId>
@@ -299,6 +312,10 @@
                 <ProvidedNeedProduct>2156</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151699</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
           <Buff>
@@ -311,6 +328,7 @@
   </Group>
 
 </ModOps>
+
 
 
 

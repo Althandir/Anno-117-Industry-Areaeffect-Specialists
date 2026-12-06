@@ -96,17 +96,17 @@
     </ModOp>
   </Group>
 
-  <!-- Specialist AE-Brooch-L -->
+  <!-- Specialist AE-BroochTalis-L -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-        <Text>Nova Fibbularia, Renowned Brooch Designer</Text>
+        <Text>Nova Fibbularia, Renowned Silverartist</Text>
         <LineId>1600000420</LineId> <!-- <GUID>1600000420</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-        <Text>Her brooches are the most sought-after in the entire kingdom. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+        <Text>Her silver brooches, combined with egyptian talismans, are the most coveted pieces of jewelry in the entire realm. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
         <LineId>1600000421</LineId>
       </Text>
       <!-- Boosted Description -->

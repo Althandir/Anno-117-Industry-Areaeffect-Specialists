@@ -96,17 +96,17 @@
     </ModOp>
   </Group>
 
-  <!-- Specialist AE-Brooch-L -->
+  <!-- Specialist AE-BroochTalis-L -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-        <Text>Nova Fibbularia, Angesehene Broschenmacherin</Text>
+        <Text>Nova Fibbularia, Silberne Kunsthandwerkerin</Text>
         <LineId>1600000420</LineId> <!-- <GUID>1600000420</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-        <Text>Ihre Broschen sind die begehrtesten im ganzen Reich. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+        <Text>Ihre silbernen Broschen in Kombination mit ägyptischen Talismanen sind die begehrtesten Schmuckstücke im ganzen Reich. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
         <LineId>1600000421</LineId>
       </Text>
       <!-- Boosted Description -->
