@@ -20,11 +20,11 @@
     <Include File="items-rare/AE-Crafters-R.xml" />
     <Include File="items-rare/AE-Cushion-R.xml" />
 
-    <Include File="items-legendary/AE-Gen-Artisans-R.xml" />
-    <Include File="items-legendary/AE-Gen-Clothiers-R.xml" />
-    <Include File="items-legendary/AE-Gen-Kitchens-R.xml" />
-    <Include File="items-legendary/AE-Gen-Victuallers-R.xml" />
-    <Include File="items-legendary/AE-Gen-Workshops-R.xml" />
+    <Include File="items-rare/AE-Gen-Artisans-R.xml" />
+    <Include File="items-rare/AE-Gen-Clothiers-R.xml" />
+    <Include File="items-rare/AE-Gen-Kitchens-R.xml" />
+    <Include File="items-rare/AE-Gen-Victuallers-R.xml" />
+    <Include File="items-rare/AE-Gen-Workshops-R.xml" />
 
     <Include File="items-rare/AE-Headpiece-R.xml" />
     <Include File="items-rare/AE-MatProd-R.xml" />
