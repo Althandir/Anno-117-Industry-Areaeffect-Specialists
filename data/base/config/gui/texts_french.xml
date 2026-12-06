@@ -601,7 +601,7 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-        <Text>Valerius Trepidus, concerned Commander</Text>
+        <Text>Valerius Trepidus, Concerned Commander</Text>
         <LineId>1600001054</LineId> <!-- <GUID>1600001054</GUID> -->
       </Text>
       <!-- Description -->
