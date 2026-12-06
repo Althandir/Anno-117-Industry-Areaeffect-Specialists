@@ -3,7 +3,7 @@
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
-        <Template>Item</Template>
+        <Template>ItemWithBoost</Template>
         <Values>
           <Standard>
             <GUID>1600000424</GUID>
@@ -108,12 +108,10 @@
             <AdditionalFunctionalEffect>1600000426</AdditionalFunctionalEffect>
           </BuildingUpgrade>
           <FactoryUpgrade>
-            <AdditionalOutput>
-              <ProductivityUpgrade>
-                <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_NonBoosted"/></Value>
-                <Percental>1</Percental>
-              </ProductivityUpgrade>
-            </AdditionalOutput>
+            <ProductivityUpgrade>
+              <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_NonBoosted"/></Value>
+              <Percental>1</Percental>
+            </ProductivityUpgrade>
           </FactoryUpgrade>
           <ResidenceUpgrade> <!--Info for Player-->
             <GoodConsumptionUpgrade>

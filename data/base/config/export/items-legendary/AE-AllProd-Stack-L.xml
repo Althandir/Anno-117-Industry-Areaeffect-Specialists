@@ -172,7 +172,6 @@
           <Buff>
             <SourceCategory>Adjacency</SourceCategory>
             <IsStackable>1</IsStackable>
-            <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
           </Buff>
         </Values>
       </Asset>
@@ -260,7 +259,6 @@
           <Buff>
             <SourceCategory>Adjacency</SourceCategory>
             <IsStackable>1</IsStackable>
-            <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
           </Buff>
         </Values>
       </Asset>
