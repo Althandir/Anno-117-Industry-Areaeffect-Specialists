@@ -32,7 +32,21 @@
     <Item>
       <ItemLink>1600000408</ItemLink>
     </Item>
-
+    <Item>
+      <ItemLink>1600000258</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001061</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001075</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001131</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001138</ItemLink>
+    </Item>
   </ModOp>
 
   <!-- RewardPool Epic -->
@@ -54,9 +68,6 @@
       <ItemLink>1600000688</ItemLink>
     </Item>
     <Item>
-      <ItemLink>1600000258</ItemLink>
-    </Item>
-    <Item>
       <ItemLink>1600001096</ItemLink>
     </Item>
     <Item>
@@ -67,18 +78,6 @@
     </Item>
     <Item>
       <ItemLink>1600001054</ItemLink>
-    </Item>
-    <Item>
-      <ItemLink>1600001061</ItemLink>
-    </Item>
-    <Item>
-      <ItemLink>1600001075</ItemLink>
-    </Item>
-    <Item>
-      <ItemLink>1600001131</ItemLink>
-    </Item>
-    <Item>
-      <ItemLink>1600001138</ItemLink>
     </Item>
     <Item>
       <ItemLink>1600001145</ItemLink>

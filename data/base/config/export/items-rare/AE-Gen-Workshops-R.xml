@@ -7,12 +7,12 @@
         <Values>
           <Standard>
             <GUID>1600001075</GUID>
-            <Name>Specialist AE-Gen-Workshops-L</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-L.png</IconFilename>
+            <Name>Specialist AE-Gen-Workshops-R</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-R.png</IconFilename>
             <InfoDescription>1600001076</InfoDescription>
           </Standard>
           <Effect>
-            <EffectScope>ObjectsInArea</EffectScope>
+            <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
@@ -28,9 +28,9 @@
           </Effect>
           <Item>
             <Niche>Economy</Niche>
-            <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
             <BarkPool>0</BarkPool> <!-- <GUID>0</GUID> -->
-            <Rarity>Legendary</Rarity>
+            <Rarity>Rare</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -40,7 +40,7 @@
           </Text>
 
           <ItemWithBoost>
-            <!-- Condition - 24x Workshops on Island -->
+            <!-- Condition - 12 Workshops on Island -->
             <BoostCondition>
               <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
               <Values>
@@ -50,7 +50,7 @@
                     <Values>
                       <Condition/>
                       <ConditionObjectCount>
-                        <Amount>24</Amount>
+                        <Amount>12</Amount>
                       </ConditionObjectCount>
                       <ObjectFilter>
                         <ObjectGUID>50612</ObjectGUID>
@@ -99,8 +99,8 @@
         <Values>
           <Standard>
             <GUID>1600001076</GUID>
-            <Name>Specialist AE-Gen-Workshops-L BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-L.png</IconFilename>
+            <Name>Specialist AE-Gen-Workshops-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-R.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001075</OasisId>
@@ -113,7 +113,7 @@
           </Buff>
           <FactoryUpgrade>
             <ProductivityUpgrade>
-              <Value><ModValue Insert="$ProductivityBuff_Generic_Legendary_NonBoosted"/></Value>
+              <Value><ModValue Insert="$ProductivityBuff_Generic_Rare_NonBoosted"/></Value>
               <Percental>1</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
@@ -127,8 +127,8 @@
         <Values>
           <Standard>
             <GUID>1600001077</GUID>
-            <Name>Specialist AE-Gen-Workshops-L FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-L.png</IconFilename>
+            <Name>Specialist AE-Gen-Workshops-R FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-R.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -159,8 +159,8 @@
         <Values>
           <Standard>
             <GUID>1600001078</GUID>
-            <Name>Specialist AE-Gen-Workshops-L FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-L.png</IconFilename>
+            <Name>Specialist AE-Gen-Workshops-R FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-R.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001075</OasisId>
@@ -169,7 +169,7 @@
             <AdditionalAttributes>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value><ModValue Insert="$AttributeBuff_Generic_Legendary_NonBoosted"/></Value>
+                  <Value><ModValue Insert="$AttributeBuff_Generic_Rare_NonBoosted"/></Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
@@ -192,8 +192,8 @@
         <Values>
           <Standard>
             <GUID>1600001079</GUID>
-            <Name>Specialist AE-Gen-Workshops-L Boosted BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-L.png</IconFilename>
+            <Name>Specialist AE-Gen-Workshops-R Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-R.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001075</OasisId>
@@ -203,7 +203,7 @@
           </BuildingUpgrade>
           <FactoryUpgrade>
             <ProductivityUpgrade>
-              <Value><ModValue Insert="$ProductivityBuff_Generic_Legendary_Boosted"/></Value>
+              <Value><ModValue Insert="$ProductivityBuff_Generic_Rare_Boosted"/></Value>
               <Percental>1</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
@@ -220,8 +220,8 @@
         <Values>
           <Standard>
             <GUID>1600001080</GUID>
-            <Name>Specialist AE-Gen-Workshops-L Boosted FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-L.png</IconFilename>
+            <Name>Specialist AE-Gen-Workshops-R Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-R.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -252,8 +252,8 @@
         <Values>
           <Standard>
             <GUID>1600001081</GUID>
-            <Name>Specialist AE-Gen-Workshops-L Boosted FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-L.png</IconFilename>
+            <Name>Specialist AE-Gen-Workshops-R Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Workshops-R.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001075</OasisId>
@@ -262,7 +262,7 @@
             <AdditionalAttributes>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value><ModValue Insert="$AttributeBuff_Generic_Legendary_Boosted"/></Value>
+                  <Value><ModValue Insert="$AttributeBuff_Generic_Rare_Boosted"/></Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>

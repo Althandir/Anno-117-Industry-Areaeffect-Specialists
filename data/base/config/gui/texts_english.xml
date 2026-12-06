@@ -101,7 +101,7 @@
       <LineId>1600000401</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Kitchens-L -->
+    <!-- Specialist AE-Gen-Kitchens-R -->
     <!-- Title -->
     <Text>
       <Text>Talented Artistic Cook</Text>
@@ -114,7 +114,7 @@
     </Text>
     <!-- Boosted Description -->
     <Text>
-      <Text>"Without a solid basis nothing can be done in my kitchen!" (300 flour in storage)</Text>
+      <Text>"Without a solid basis nothing can be done in my kitchen!" (100 flour in storage)</Text>
       <LineId>1600000260</LineId>
     </Text>
 
@@ -489,7 +489,7 @@
       <LineId>1600001056</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Artisans-L -->
+    <!-- Specialist AE-Gen-Artisans-R -->
     <!-- Title -->
     <Text>
       <Text>Musica Fabra, Humming Artisan</Text>
@@ -502,11 +502,11 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Mosaics in different colors are their muse. (400x Mosaics in Storage)</Text>
+      <Text>Mosaics in different colors are their muse. (150x Mosaics in Storage)</Text>
       <LineId>1600001063</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Clothiers-L -->
+    <!-- Specialist AE-Gen-Clothiers-R -->
     <!-- Title -->
     <Text>
       <Text>Livia Acuscula, Up-and-coming Seamstress</Text>
@@ -519,11 +519,11 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Only competition keeps her inner fire burning. (30x Clothiers on Island)</Text>
+      <Text>Only competition keeps her inner fire burning. (8x Clothiers on Island)</Text>
       <LineId>1600001133</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Victuallers-L -->
+    <!-- Specialist AE-Gen-Victuallers-R -->
     <!-- Title -->
     <Text>
       <Text>Vibius Fontinalis, Green-eyed Craftsman</Text>
@@ -536,11 +536,11 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Always in need of fresh drinkable water. (10x Wells on Island)</Text>
+      <Text>Always in need of fresh drinkable water. (6x Wells on Island)</Text>
       <LineId>1600001140</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Workshops-L -->
+    <!-- Specialist AE-Gen-Workshops-R -->
     <!-- Title -->
     <Text>
       <Text>Quintus Faber, Inventive Craftsman</Text>
@@ -553,7 +553,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>Tries to find different perspectives and ideas. (24x Workshops on Island)</Text>
+      <Text>Tries to find different perspectives and ideas. (12x Workshops on Island)</Text>
       <LineId>1600001077</LineId>
     </Text>
 

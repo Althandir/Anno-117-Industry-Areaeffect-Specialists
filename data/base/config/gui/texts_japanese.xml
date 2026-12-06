@@ -101,7 +101,7 @@
       <LineId>1600000401</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Kitchens-L -->
+    <!-- Specialist AE-Gen-Kitchens-R -->
     <!-- Title -->
     <Text>
       <Text>Talented Artistic Cook</Text>
@@ -489,7 +489,7 @@
       <LineId>1600001056</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Artisans-L -->
+    <!-- Specialist AE-Gen-Artisans-R -->
     <!-- Title -->
     <Text>
       <Text>Musica Fabra, Humming Artisan</Text>
@@ -506,7 +506,7 @@
       <LineId>1600001063</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Clothiers-L -->
+    <!-- Specialist AE-Gen-Clothiers-R -->
     <!-- Title -->
     <Text>
       <Text>Livia Acuscula, Up-and-coming Seamstress</Text>
@@ -523,7 +523,7 @@
       <LineId>1600001133</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Victuallers-L -->
+    <!-- Specialist AE-Gen-Victuallers-R -->
     <!-- Title -->
     <Text>
       <Text>Vibius Fontinalis, Green-eyed Craftsman</Text>
@@ -540,7 +540,7 @@
       <LineId>1600001140</LineId>
     </Text>
 
-    <!-- Specialist AE-Gen-Workshops-L -->
+    <!-- Specialist AE-Gen-Workshops-R -->
     <!-- Title -->
     <Text>
       <Text>Quintus Faber, Inventive Craftsman</Text>

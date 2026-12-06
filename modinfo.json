@@ -98,29 +98,21 @@
     {
       "default": "0"
     },    
-    "ProductivityBuff_Generic_Legendary_NonBoosted":
+    "ProductivityBuff_Generic_Rare_NonBoosted":
     {
-      "default": "5"
+      "default": "10"
     },
-    "ProductivityBuff_Generic_Legendary_Boosted":
+    "ProductivityBuff_Generic_Rare_Boosted":
     {
-      "default": "15"
-    },    
-    "ProductivityBuff_Generic_Legendary_NonBoosted_Arms":
-    {
-      "default": "-20"
+      "default": "25"
     },
-    "ProductivityBuff_Generic_Legendary_Boosted_Arms":
-    {
-      "default": "-20"
-    },
-    "AttributeBuff_Generic_Legendary_NonBoosted":
+    "AttributeBuff_Generic_Rare_NonBoosted":
     {
       "default": "1"
     },
-    "AttributeBuff_Generic_Legendary_Boosted":
+    "AttributeBuff_Generic_Rare_Boosted":
     {
-      "default": "2"
+      "default": "1"
     }
   }
 

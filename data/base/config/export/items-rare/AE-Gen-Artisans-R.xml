@@ -1,77 +1,64 @@
 <ModOps>
-  <!-- Item Definition GUID:1600001131 - 1600001134 + 1600001135 - 1600001137 | LineID:1600001131 - 1600001133 -->
+  <!-- Item Definition GUID:1600001061 - 1600001064 + 1600001065 - 1600001067 | LineID:1600001061 - 1600001063 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>ItemWithBoost</Template>
         <Values>
           <Standard>
-            <GUID>1600001131</GUID>
-            <Name>Specialist AE-Gen-Clothiers-L</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Clothiers-L.png</IconFilename>
-            <InfoDescription>1600001132</InfoDescription>
+            <GUID>1600001061</GUID>
+            <Name>Specialist AE-Gen-Artisans-R</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Artisans-R.png</IconFilename>
+            <InfoDescription>1600001062</InfoDescription>
           </Standard>
           <Effect>
-            <EffectScope>ObjectsInArea</EffectScope>
+            <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600001132</GUID>
+                <GUID>1600001062</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>50611</GUID>
+                <GUID>50604</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
             <Niche>Economy</Niche>
-            <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
             <BarkPool>0</BarkPool> <!-- <GUID>0</GUID> -->
-            <Rarity>Legendary</Rarity>
+            <Rarity>Rare</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600001131</OasisId>
+            <OasisId>1600001061</OasisId>
           </Text>
 
           <ItemWithBoost>
-            <!-- Condition - 30x Clothiers on Island -->
+            <!-- Condition - min. 150 Mosaics in Storage -->
             <BoostCondition>
               <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
               <Values>
                 <PreConditionList>
                   <Condition>
-                    <Template>ConditionObjectCount</Template>
+                    <Template>ConditionPlayerCounter</Template>
                     <Values>
                       <Condition/>
-                      <ConditionObjectCount>
-                        <Amount>30</Amount>
-                      </ConditionObjectCount>
-                      <ObjectFilter>
-                        <ObjectGUID>50611</ObjectGUID>
-                        <ObjectLocations>
-                          <Template>LocationFilter</Template>
-                          <Values>
-                            <LocationFilter>
-                              <ObjectLocations>
-                                <ObjectFilter>
-                                  <Template>ObjectFilter</Template>
-                                  <Values>
-                                    <ObjectFilter>
-                                      <UseContextObjects>1</UseContextObjects>
-                                    </ObjectFilter>
-                                  </Values>
-                                </ObjectFilter>
-                              </ObjectLocations>
-                            </LocationFilter>
-                          </Values>
-                        </ObjectLocations>
-                      </ObjectFilter>
+                      <ConditionPlayerCounter>
+                        <PlayerCounter>GoodsInStock</PlayerCounter>
+                        <Context>2152</Context>
+                        <CounterAmount>150</CounterAmount>
+                        <CounterScope>Area</CounterScope>
+                      </ConditionPlayerCounter>
+                      <ConditionLocationProps/>
+                      <ConditionCounterProps/>
+                      <ConditionPropsComparable/>
+                      <ConditionPropsExaminableObjects/>
                     </Values>
                   </Condition>
                 </PreConditionList>
@@ -79,10 +66,10 @@
             </BoostCondition>
             <BoostBuffs>
               <Item>
-                <GUID>1600001135</GUID>
+                <GUID>1600001065</GUID>
               </Item>
             </BoostBuffs>
-            <BoostHint>1600001133</BoostHint>
+            <BoostHint>1600001063</BoostHint>
           </ItemWithBoost>
 
         </Values>
@@ -98,22 +85,22 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001132</GUID>
-            <Name>Specialist AE-Gen-Clothiers-L BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Clothiers-L.png</IconFilename>
+            <GUID>1600001062</GUID>
+            <Name>Specialist AE-Gen-Artisans-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Artisans-R.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001131</OasisId>
+            <OasisId>1600001061</OasisId>
           </Text>
           <BuildingUpgrade>
-            <AdditionalFunctionalEffect>1600001133</AdditionalFunctionalEffect>
+            <AdditionalFunctionalEffect>1600001063</AdditionalFunctionalEffect>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
           <FactoryUpgrade>
             <ProductivityUpgrade>
-              <Value><ModValue Insert="$ProductivityBuff_Generic_Legendary_NonBoosted"/></Value>
+              <Value><ModValue Insert="$ProductivityBuff_Generic_Rare_NonBoosted"/></Value>
               <Percental>1</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
@@ -126,16 +113,16 @@
         <Template>Effect</Template>
         <Values>
           <Standard>
-            <GUID>1600001133</GUID>
-            <Name>Specialist AE-Gen-Clothiers-L FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Clothiers-L.png</IconFilename>
+            <GUID>1600001063</GUID>
+            <Name>Specialist AE-Gen-Artisans-R FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Artisans-R.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Adjacency</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600001134</GUID>
+                <GUID>1600001064</GUID>
               </Item>
             </Buffs>
             <Targets>
@@ -147,7 +134,7 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Text>
-            <OasisId>1600001131</OasisId>
+            <OasisId>1600001061</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -158,21 +145,21 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001134</GUID>
-            <Name>Specialist AE-Gen-Clothiers-L FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Clothiers-L.png</IconFilename>
+            <GUID>1600001064</GUID>
+            <Name>Specialist AE-Gen-Artisans-R FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Artisans-R.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001131</OasisId>
+            <OasisId>1600001061</OasisId>
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Money>
+              <Belief>
                 <AmountOrPercent>
-                  <Value><ModValue Insert="$AttributeBuff_Generic_Legendary_NonBoosted"/></Value>
+                  <Value><ModValue Insert="$AttributeBuff_Generic_Rare_NonBoosted"/></Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </Money>
+              </Belief>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <Buff>
@@ -191,19 +178,19 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001135</GUID>
-            <Name>Specialist AE-Gen-Clothiers-L Boosted BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Clothiers-L.png</IconFilename>
+            <GUID>1600001065</GUID>
+            <Name>Specialist AE-Gen-Artisans-R Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Artisans-R.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001131</OasisId>
+            <OasisId>1600001061</OasisId>
           </Text>
           <BuildingUpgrade>
-            <AdditionalFunctionalEffect>1600001136</AdditionalFunctionalEffect>
+            <AdditionalFunctionalEffect>1600001066</AdditionalFunctionalEffect>
           </BuildingUpgrade>
           <FactoryUpgrade>
             <ProductivityUpgrade>
-              <Value><ModValue Insert="$ProductivityBuff_Generic_Legendary_Boosted"/></Value>
+              <Value><ModValue Insert="$ProductivityBuff_Generic_Rare_Boosted"/></Value>
               <Percental>1</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
@@ -219,16 +206,16 @@
         <Template>Effect</Template>
         <Values>
           <Standard>
-            <GUID>1600001136</GUID>
-            <Name>Specialist AE-Gen-Clothiers-L Boosted FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Clothiers-L.png</IconFilename>
+            <GUID>1600001066</GUID>
+            <Name>Specialist AE-Gen-Artisans-R Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Artisans-R.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Adjacency</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600001137</GUID>
+                <GUID>1600001067</GUID>
               </Item>
             </Buffs>
             <Targets>
@@ -240,7 +227,7 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Text>
-            <OasisId>1600001131</OasisId>
+            <OasisId>1600001061</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -251,21 +238,21 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001137</GUID>
-            <Name>Specialist AE-Gen-Clothiers-L Boosted FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Clothiers-L.png</IconFilename>
+            <GUID>1600001067</GUID>
+            <Name>Specialist AE-Gen-Artisans-R Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Artisans-R.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001131</OasisId>
+            <OasisId>1600001061</OasisId>
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Money>
+              <Belief>
                 <AmountOrPercent>
-                  <Value><ModValue Insert="$AttributeBuff_Generic_Legendary_Boosted"/></Value>
+                  <Value><ModValue Insert="$AttributeBuff_Generic_Rare_Boosted"/></Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </Money>
+              </Belief>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <Buff>
