@@ -64,7 +64,6 @@
                 </BuildingUpgrade>
                 <Buff>
                     <SourceCategory>Item</SourceCategory>
-                    <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
                 </Buff>
             </Values>
         </Asset>
@@ -92,7 +91,6 @@
                             <GUID>31046</GUID>
                         </Item>
                     </Targets>
-                    <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
                     <HideInGovernorsBar>1</HideInGovernorsBar>
                 </Effect>
                 <Text>
@@ -127,7 +125,6 @@
                 <Buff>
                     <SourceCategory>Adjacency</SourceCategory>
                     <IsStackable>1</IsStackable>
-                    <ExcludeEffectSourceGUID>1</ExcludeEffectSourceGUID>
                 </Buff>
             </Values>
         </Asset>
