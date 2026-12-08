@@ -113,6 +113,10 @@
                 <ProvidedNeedProduct>2166</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151701</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
         </Values>
@@ -185,6 +189,10 @@
                 <ProvidedNeedProduct>2166</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151701</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
           <Buff>
@@ -225,6 +233,10 @@
             <GoodConsumptionUpgrade>
               <Item>
                 <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151701</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
@@ -297,6 +309,10 @@
             <GoodConsumptionUpgrade>
               <Item>
                 <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151701</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
