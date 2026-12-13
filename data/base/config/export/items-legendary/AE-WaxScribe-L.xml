@@ -117,7 +117,7 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_NonBoosted"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
           <ResidenceUpgrade> <!--Info for Player-->
@@ -233,7 +233,7 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_Boosted"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
           <ResidenceUpgrade> <!--Info for Player-->
