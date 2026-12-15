@@ -71,7 +71,7 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value>15</Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
         </Values>
