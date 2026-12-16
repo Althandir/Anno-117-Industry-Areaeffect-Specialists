@@ -1,5 +1,5 @@
 <ModOps>
-  <!-- Item Definition GUID:1600001289 - 1600001291 | LineID:1600001289 - 1600001290 -->
+  <!-- Item Definition GUID:1600001289 - 1600001292 | LineID:1600001289 - 1600001290 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -71,7 +71,7 @@
             <GoodConsumptionUpgrade>
               <Item>
                 <ProvidedNeedProduct>151689</ProvidedNeedProduct>
-                <AmountInPercent>-20</AmountInPercent>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
@@ -159,7 +159,7 @@
             <GoodConsumptionUpgrade>
               <Item>
                 <ProvidedNeedProduct>151689</ProvidedNeedProduct>
-                <AmountInPercent>-20</AmountInPercent>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
           </ResidenceUpgrade>
