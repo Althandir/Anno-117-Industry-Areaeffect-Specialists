@@ -722,6 +722,22 @@
       <LineId>1600001290</LineId>
     </Text>
 
+    <!-- Specialist AE-Kollu-L -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Colorful Kollyrist</Text>
+      <LineId>1600001421</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>[Placeholder] &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001422</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>[Placeholder] (250 Pigments in Storage)</Text>
+      <LineId>1600001423</LineId>
+    </Text>
   </ModOp>
 </ModOps>
 
