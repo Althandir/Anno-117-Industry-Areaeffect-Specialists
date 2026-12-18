@@ -725,20 +725,82 @@
     <!-- Specialist AE-Kollu-L -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Colorful Kollyrist</Text>
+      <Text>Aman-chroma, Colorful Kollyrist</Text>
       <LineId>1600001421</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>[Placeholder] &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <Text>"Why having only one color if you can have multiple." &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
       <LineId>1600001422</LineId>
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>[Placeholder] (250 Pigments in Storage)</Text>
+      <Text>Experiments with different colors (250 Pigments in Storage)</Text>
       <LineId>1600001423</LineId>
     </Text>
+
+    <!-- Specialist AE-Bathmilk-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Aphelias, Bathing Healer</Text>
+      <LineId>1600001409</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Let a good bath cure your deepest wounds." &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001410</LineId>
+    </Text>
+
+    <!-- Specialist AE-Collar-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Monilia, Luxorius Collardresser</Text>
+      <LineId>1600001413</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Each collar is a masterpiece of art." &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001414</LineId>
+    </Text>
+
+    <!-- Specialist AE-PerfumedOil-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Scent-meret, Tamer of Scents</Text>
+      <LineId>1600001417</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Removes even the sturdiest smell. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001418</LineId>
+    </Text>
+
+    <!-- Specialist AE-OilLamps-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Lamp-os, Lampbuilder</Text>
+      <LineId>1600001405</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Have you tried turning the fire off and on again?" &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001406</LineId>
+    </Text>
+
+    <!-- Specialist AE-Kalasiris-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Byssina, Kalasirisdresser </Text>
+      <LineId>1600001401</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>For each occasion a fitting kalasiris. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001402</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
+
 
 

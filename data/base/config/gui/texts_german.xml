@@ -722,6 +722,83 @@
       <LineId>1600001291</LineId>
     </Text>
 
+    <!-- Specialist AE-Kollu-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Aman-chroma, Farbenfrohe Kollyristin</Text>
+      <LineId>1600001421</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Warum alles nur in einer Farbe herstellen wenn man mehrere haben kann?" &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001422</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>Experimentiert mit verschiedenen Farben (250 Pigmente im Lager)</Text>
+      <LineId>1600001423</LineId>
+    </Text>
+
+    <!-- Specialist AE-Bathmilk-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Aphelias, Badeheiler</Text>
+      <LineId>1600001409</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Lass ein gutes Bad deine tiefsten Wunden heilen." &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001410</LineId>
+    </Text>
+
+    <!-- Specialist AE-Collar-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Monilia, Luxuriöse Kragenherstellerin</Text>
+      <LineId>1600001413</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Jeder Kragen ist ein Meisterwerk der Kunst." &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001414</LineId>
+    </Text>
+
+    <!-- Specialist AE-PerfumedOil-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Scent-meret, Bändigerin des Geruchs</Text>
+      <LineId>1600001417</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Entfernt jeden hartnäckigen Geruch. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001418</LineId>
+    </Text>
+
+    <!-- Specialist AE-OilLamps-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Lamp-os, Lampenbauer</Text>
+      <LineId>1600001405</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Hast du versuht es ein- und wieder auszuschalten?" &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001406</LineId>
+    </Text>
+
+    <!-- Specialist AE-Kalasiris-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Byssina, Kalasirisschneiderin </Text>
+      <LineId>1600001401</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Hat für jeden Anlass ein passendes Kalasiris. &#xD;(Altdolphin-Industry-AreaEffects-Pack)</Text>
+      <LineId>1600001402</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
 
