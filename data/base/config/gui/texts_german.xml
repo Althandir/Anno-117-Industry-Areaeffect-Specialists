@@ -373,7 +373,7 @@
     <!-- Specialist AE-Beer-L -->
     <!-- Title -->
     <Text>
-      <Text>Lucius Braciarius, Meister des Bieres.</Text>
+      <Text>Lucius Braciarius, Meister des Bieres</Text>
       <LineId>1600001145</LineId>
     </Text>
     <!-- Description -->
@@ -383,7 +383,7 @@
     </Text>
     <!-- Boosted Hint -->
     <Text>
-      <Text>"In dem man Kräuter in das Bier mischt wird der Geschmack über Generationen hinweg erhalten." (400 Kräuter im Lager)</Text>
+      <Text>"Dank einer Kräutermischung im Bier bleibt der Geschmack über Generationen hinweg erhalten." (400 Kräuter im Lager)</Text>
       <LineId>1600001147</LineId>
     </Text>
 
