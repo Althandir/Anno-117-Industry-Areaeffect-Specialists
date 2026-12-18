@@ -1,42 +1,48 @@
 <ModOps>
-  <!-- Item Definition GUID:1600000432 - 1600000438 | LineID:1600000432 - 1600000434  -->
+  <!-- Item Definition GUID:1600000635 - 1600000641 | LineID:1600000635 - 1600000637  -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>ItemWithBoost</Template>
         <Values>
           <Standard>
-            <GUID>1600000432</GUID>
-            <Name>Specialist AE-Lyres-L</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
-            <InfoDescription>1600000433</InfoDescription>
+            <GUID>1600000635</GUID>
+            <Name>Specialist AE-TogaTrShen-L</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
+            <InfoDescription>1600000636</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>ObjectsInArea</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000433</GUID>
+                <GUID>1600000636</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>4832</GUID>
+                <GUID>3191</GUID>
+              </Item>
+              <Item>
+                <GUID>5608</GUID>
+              </Item>
+              <Item>
+                <GUID>152648</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Research</Niche>
+            <Niche>Finance</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
-            <BarkPool>83327</BarkPool> <!-- <GUID>83327</GUID> -->
+            <BarkPool>80243</BarkPool> <!-- <GUID>80243</GUID> -->
             <Rarity>Legendary</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600000432</OasisId>
+            <OasisId>1600000635</OasisId>
           </Text>
 
           <ItemWithBoost>
@@ -44,16 +50,16 @@
               <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
               <Values>
                 <PreConditionList>
-                  <!-- Condition 1 - 8x Lyre Maker on Island -->
+                  <!-- Condition 1 - 10x Medicus on Island -->
                   <Condition>
                     <Template>ConditionObjectCount</Template>
                     <Values>
                       <Condition/>
                       <ConditionObjectCount>
-                        <Amount>8</Amount>
+                        <Amount>10</Amount>
                       </ConditionObjectCount>
                       <ObjectFilter>
-                        <ObjectGUID>4832</ObjectGUID>
+                        <ObjectGUID>38561</ObjectGUID>
                         <ObjectLocations>
                           <Template>LocationFilter</Template>
                           <Values>
@@ -79,10 +85,10 @@
             </BoostCondition>
             <BoostBuffs>
               <Item>
-                <GUID>1600000436</GUID>
+                <GUID>1600000639</GUID>
               </Item>
             </BoostBuffs>
-            <BoostHint>1600000434</BoostHint>
+            <BoostHint>1600000637</BoostHint>
           </ItemWithBoost>
 
         </Values>
@@ -98,15 +104,15 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000433</GUID>
-            <Name>Specialist AE-Lyres-L BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <GUID>1600000636</GUID>
+            <Name>Specialist AE-TogaTrShen-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000432</OasisId>
+            <OasisId>1600000635</OasisId>
           </Text>
           <BuildingUpgrade>
-            <AdditionalFunctionalEffect>1600000434</AdditionalFunctionalEffect>
+            <AdditionalFunctionalEffect>1600000637</AdditionalFunctionalEffect>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -114,13 +120,21 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_NonBoosted"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
           <ResidenceUpgrade> <!--Info for Player-->
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <ProvidedNeedProduct>2145</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>2158</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
@@ -134,16 +148,16 @@
         <Template>Effect</Template>
         <Values>
           <Standard>
-            <GUID>1600000434</GUID>
-            <Name>Specialist AE-Lyres-L FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <GUID>1600000637</GUID>
+            <Name>Specialist AE-TogaTrShen-L FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Adjacency</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000435</GUID>
+                <GUID>1600000638</GUID>
               </Item>
             </Buffs>
             <Targets>
@@ -155,7 +169,7 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Text>
-            <OasisId>1600000432</OasisId>
+            <OasisId>1600000635</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -166,33 +180,41 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000435</GUID>
-            <Name>Specialist AE-Lyres-L FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <GUID>1600000638</GUID>
+            <Name>Specialist AE-TogaTrShen-L FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000432</OasisId>
+            <OasisId>1600000635</OasisId>
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Knowledge>
-                <AmountOrPercent>
-                  <Value>1</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Knowledge>
-              <FireSafety>
+              <Population>
                 <AmountOrPercent>
                   <Value>0.5</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </FireSafety>
+              </Population>
+              <Money>
+                <AmountOrPercent>
+                  <Value>1</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Money>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <ResidenceUpgrade>
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <ProvidedNeedProduct>2145</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>2158</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
@@ -212,15 +234,15 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000436</GUID>
-            <Name>Specialist AE-Lyres-L Boosted BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <GUID>1600000639</GUID>
+            <Name>Specialist AE-TogaTrShen-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000432</OasisId>
+            <OasisId>1600000635</OasisId>
           </Text>
           <BuildingUpgrade>
-            <AdditionalFunctionalEffect>1600000437</AdditionalFunctionalEffect>
+            <AdditionalFunctionalEffect>1600000640</AdditionalFunctionalEffect>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -228,13 +250,21 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_Boosted"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
           <ResidenceUpgrade> <!--Info for Player-->
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <ProvidedNeedProduct>2145</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>2158</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
@@ -248,16 +278,16 @@
         <Template>Effect</Template>
         <Values>
           <Standard>
-            <GUID>1600000437</GUID>
-            <Name>Specialist AE-Lyres-L Boosted FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <GUID>1600000640</GUID>
+            <Name>Specialist AE-TogaTrShen-L Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Adjacency</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000438</GUID>
+                <GUID>1600000641</GUID>
               </Item>
             </Buffs>
             <Targets>
@@ -269,7 +299,7 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Text>
-            <OasisId>1600000432</OasisId>
+            <OasisId>1600000635</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -280,33 +310,41 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000438</GUID>
-            <Name>Specialist AE-Lyres-L Boosted FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/f_AE-Lyres-L.png</IconFilename>
+            <GUID>1600000641</GUID>
+            <Name>Specialist AE-TogaTrShen-L Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-TogaTrShen-L.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000432</OasisId>
+            <OasisId>1600000635</OasisId>
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Knowledge>
-                <AmountOrPercent>
-                  <Value>2</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Knowledge>
-              <FireSafety>
+              <Population>
                 <AmountOrPercent>
                   <Value>1</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </FireSafety>
+              </Population>
+              <Money>
+                <AmountOrPercent>
+                  <Value>2</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Money>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <ResidenceUpgrade>
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <ProvidedNeedProduct>2145</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>2158</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
@@ -320,3 +358,5 @@
   </Group>
 
 </ModOps>
+
+

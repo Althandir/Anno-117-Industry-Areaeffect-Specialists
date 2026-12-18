@@ -8,7 +8,7 @@
           <Standard>
             <GUID>1600000134</GUID>
             <Name>Specialist AE-Fuel-Stack-E</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/m_AE-Fuel-Stack-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Fuel-Stack-E.png</IconFilename>
             <InfoDescription>1600000135</InfoDescription>
           </Standard>
           <Effect>
@@ -54,7 +54,7 @@
           <Standard>
             <GUID>1600000135</GUID>
             <Name>Specialist AE-Fuel-Stack-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/m_AE-Fuel-Stack-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Fuel-Stack-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000134</OasisId>
@@ -67,7 +67,7 @@
           </Buff>
           <FactoryUpgrade>
             <ProductivityUpgrade>
-              <Value>-20</Value>
+              <Value>-10</Value>
               <Percental>1</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
@@ -82,7 +82,7 @@
           <Standard>
             <GUID>1600000617</GUID>
             <Name>Specialist AE-Fuel-Stack-E FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/m_AE-Fuel-Stack-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Fuel-Stack-E.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -114,7 +114,7 @@
           <Standard>
             <GUID>1600000136</GUID>
             <Name>Specialist AE-Fuel-Stack-E FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/m_AE-Fuel-Stack-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Fuel-Stack-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000134</OasisId>
@@ -123,7 +123,7 @@
             <AdditionalAttributes>
               <FireSafety>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>1.5</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </FireSafety>

@@ -96,12 +96,6 @@
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
-          <FactoryUpgrade>
-            <ProductivityUpgrade>
-              <Value><ModValue Insert="$ProductivityBuff_Generic_Legendary_NonBoosted_Arms"/></Value>
-              <Percental>1</Percental>
-            </ProductivityUpgrade>
-          </FactoryUpgrade>
         </Values>
       </Asset>
     </ModOp>
@@ -160,7 +154,7 @@
               </Prestige>
               <Money>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>1</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Money>
@@ -192,12 +186,6 @@
           <BuildingUpgrade>
             <AdditionalFunctionalEffect>1600001059</AdditionalFunctionalEffect>
           </BuildingUpgrade>
-          <FactoryUpgrade>
-            <ProductivityUpgrade>
-              <Value><ModValue Insert="$ProductivityBuff_Generic_Legendary_Boosted_Arms"/></Value>
-              <Percental>1</Percental>
-            </ProductivityUpgrade>
-          </FactoryUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
@@ -253,16 +241,10 @@
             <AdditionalAttributes>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>3</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
-              <Knowledge>
-                <AmountOrPercent>
-                  <Value>1</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Knowledge>
               <Money>
                 <AmountOrPercent>
                   <Value>2</Value>

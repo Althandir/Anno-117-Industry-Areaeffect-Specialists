@@ -3,12 +3,12 @@
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
-        <Template>Item</Template>
+        <Template>ItemWithBoost</Template>
         <Values>
           <Standard>
             <GUID>1600000688</GUID>
             <Name>Specialist AE-Soap-L</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/r_m_AE-Soap-L.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Soap-L.png</IconFilename>
             <InfoDescription>1600000689</InfoDescription>
           </Standard>
           <Effect>
@@ -102,7 +102,7 @@
           <Standard>
             <GUID>1600000689</GUID>
             <Name>Specialist AE-Soap-L BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/r_m_AE-Soap-L.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Soap-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000688</OasisId>
@@ -116,7 +116,7 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_NonBoosted"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
           <ResidenceUpgrade> <!--Info for Player-->
@@ -138,7 +138,7 @@
           <Standard>
             <GUID>1600000690</GUID>
             <Name>Specialist AE-Soap-L FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/r_m_AE-Soap-L.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Soap-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -170,7 +170,7 @@
           <Standard>
             <GUID>1600000691</GUID>
             <Name>Specialist AE-Soap-L FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/r_m_AE-Soap-L.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Soap-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000688</OasisId>
@@ -216,7 +216,7 @@
           <Standard>
             <GUID>1600000692</GUID>
             <Name>Specialist AE-Soap-L Boosted BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/r_m_AE-Soap-L.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Soap-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000688</OasisId>
@@ -230,7 +230,7 @@
           <FactoryUpgrade>
             <ProductivityUpgrade>
               <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_Boosted"/></Value>
-              <Percental>1</Percental>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
           <ResidenceUpgrade> <!--Info for Player-->
@@ -252,7 +252,7 @@
           <Standard>
             <GUID>1600000693</GUID>
             <Name>Specialist AE-Soap-L Boosted FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/r_m_AE-Soap-L.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Soap-L.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
@@ -284,7 +284,7 @@
           <Standard>
             <GUID>1600000694</GUID>
             <Name>Specialist AE-Soap-L Boosted FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/r_m_AE-Soap-L.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Soap-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000688</OasisId>

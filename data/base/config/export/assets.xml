@@ -6,37 +6,46 @@
 -->
 <ModOps>
 
-<!-- Common Specialists -->
-<Group>
+  <!-- Common Specialists -->
+  <Group>
     <Include File="items-common/AE-AllProd-Stack-C.xml" />
-</Group>
+  </Group>
 
-<!-- Rare Specialists -->
-<Group>
+  <!-- Rare Specialists -->
+  <Group>
+    <Include File="items-rare/AE-Animals-R.xml" />
     <Include File="items-rare/AE-StoneCutter-R.xml" />
     <Include File="items-rare/AE-Armories-R.xml" />
     <Include File="items-rare/AE-Chemical-R.xml" />
     <Include File="items-rare/AE-Crafters-R.xml" />
     <Include File="items-rare/AE-Cushion-R.xml" />
-    <Include File="items-rare/AE-MatProd-R.xml" />
-    <Include File="items-rare/AE-Animals-R.xml" />
+
+    <Include File="items-rare/AE-Gen-Artisans-R.xml" />
+    <Include File="items-rare/AE-Gen-Clothiers-R.xml" />
+    <Include File="items-rare/AE-Gen-Kitchens-R.xml" />
+    <Include File="items-rare/AE-Gen-Victuallers-R.xml" />
+    <Include File="items-rare/AE-Gen-Workshops-R.xml" />
+
     <Include File="items-rare/AE-Headpiece-R.xml" />
+    <Include File="items-rare/AE-MatProd-R.xml" />
     <Include File="items-rare/AE-Caviar-R.xml" />
-</Group>
 
-<!-- Epic Specialists -->
-<Group>
+  </Group>
+
+  <!-- Epic Specialists -->
+  <Group>
     <Include File="items-epic/AE-Fuel-Stack-E.xml" />
-</Group>
+    <Include File="items-epic/AE-Goose-E.xml" />
+  </Group>
 
-<!-- Legendary Specialists -->
-<Group>
+  <!-- Legendary Specialists -->
+  <Group>
     <Include File="items-legendary/AE-AllProd-Stack-L.xml" />
 
     <Include File="items-legendary/AE-Amphores-L.xml" />
     <Include File="items-legendary/AE-Beer-L.xml" />
-    <Include File="items-legendary/AE-Bread-L.xml" />
-    <Include File="items-legendary/AE-Brooch-L.xml" />
+    <Include File="items-legendary/AE-BreadKayk-L.xml" />
+    <Include File="items-legendary/AE-BroochTalis-L.xml" />
     <Include File="items-legendary/AE-BTongue-L.xml" />
     <Include File="items-legendary/AE-Chariot-L.xml" />
     <Include File="items-legendary/AE-Cheese-L.xml" />
@@ -45,15 +54,10 @@
     <Include File="items-legendary/AE-Garum-L.xml" />
 
     <Include File="items-legendary/AE-Gen-Arms-L.xml" />
-    <Include File="items-legendary/AE-Gen-Artisans-L.xml" />
-    <Include File="items-legendary/AE-Gen-Clothiers-L.xml" />
-    <Include File="items-legendary/AE-Gen-Kitchens-L.xml" />
-    <Include File="items-legendary/AE-Gen-Victuallers-L.xml" />
-    <Include File="items-legendary/AE-Gen-Workshops-L.xml" />
 
     <Include File="items-legendary/AE-HairWig-L.xml" />
     <Include File="items-legendary/AE-Lounger-L.xml" />
-    <Include File="items-legendary/AE-Lyres-L.xml" />
+    <Include File="items-legendary/AE-LyresSistrum-L.xml" />
     <Include File="items-legendary/AE-Mirror-L.xml" />
     <Include File="items-legendary/AE-Oyster-L.xml" />
     <Include File="items-legendary/AE-PeltHatPil-L.xml" />
@@ -62,47 +66,50 @@
     <Include File="items-legendary/AE-RoastMeatPlate-L.xml" />
     <Include File="items-legendary/AE-Sandals-L.xml" />
     <Include File="items-legendary/AE-Soap-L.xml" />
-    <Include File="items-legendary/AE-TogaTr-L.xml" />
+    <Include File="items-legendary/AE-TogaTrShen-L.xml" />
     <Include File="items-legendary/AE-Tunics-L.xml" />
     <Include File="items-legendary/AE-WaxScribe-L.xml" />
     <Include File="items-legendary/AE-Wine-L.xml" />
 
-</Group>
+  </Group>
 
-<!-- Add to Pools -->
-<Include File="pools/AssetList/AssetListPool.xml" />
-<Include File="pools/RewardPool/AllItemsSpecialists.xml" />
+  <!-- Add to Pools -->
+  <Include File="pools/AssetList/AssetListPool.xml" />
+  <Include File="pools/RewardPool/AllItemsSpecialists.xml" />
 
-<Include File="pools/RewardPool/Culture-R.xml" />
-<Include File="pools/RewardPool/Culture-L.xml" />
+  <Include File="pools/RewardPool/Culture-R.xml" />
+  <Include File="pools/RewardPool/Culture-L.xml" />
 
-<Include File="pools/RewardPool/Diplomacy-E.xml" />
-<Include File="pools/RewardPool/Diplomacy-L.xml" />
+  <Include File="pools/RewardPool/Diplomacy-E.xml" />
+  <Include File="pools/RewardPool/Diplomacy-L.xml" />
 
-<Include File="pools/RewardPool/Economy-L.xml" />
+  <Include File="pools/RewardPool/Economy-R.xml" />
+  <Include File="pools/RewardPool/Economy-L.xml" />
 
-<Include File="pools/RewardPool/Finance-C.xml" />
-<Include File="pools/RewardPool/Finance-E.xml" />
-<Include File="pools/RewardPool/Finance-L.xml" />
-<Include File="pools/RewardPool/Finance-R.xml" />
+  <Include File="pools/RewardPool/Finance-C.xml" />
+  <Include File="pools/RewardPool/Finance-E.xml" />
+  <Include File="pools/RewardPool/Finance-L.xml" />
+  <Include File="pools/RewardPool/Finance-R.xml" />
 
-<Include File="pools/RewardPool/Military-E.xml" />
-<Include File="pools/RewardPool/Military-L.xml" />
-<Include File="pools/RewardPool/Military-R.xml" />
+  <Include File="pools/RewardPool/Military-E.xml" />
+  <Include File="pools/RewardPool/Military-L.xml" />
+  <Include File="pools/RewardPool/Military-R.xml" />
 
-<Include File="pools/RewardPool/Nature-R.xml" />
-<Include File="pools/RewardPool/Nature-L.xml" />
+  <Include File="pools/RewardPool/Nature-R.xml" />
+  <Include File="pools/RewardPool/Nature-E.xml" />
+  <Include File="pools/RewardPool/Nature-L.xml" />
 
-<Include File="pools/RewardPool/Religion-R.xml" />
-<Include File="pools/RewardPool/Religion-L.xml" />
+  <Include File="pools/RewardPool/Religion-R.xml" />
+  <Include File="pools/RewardPool/Religion-L.xml" />
 
-<Include File="pools/RewardPool/Research-L.xml" />
-<Include File="pools/RewardPool/Research-R.xml" />
+  <Include File="pools/RewardPool/Research-L.xml" />
+  <Include File="pools/RewardPool/Research-R.xml" />
 
-<!-- Add to Traderpools --> 
-<Include File="pools/Traders/pools-albion.xml" />
-<Include File="pools/Traders/pools-latium.xml" />
-<Include File="pools/Traders/pools-dlc3.xml" />
+  <!-- Add to Traderpools -->
+  <Include File="pools/Traders/pools-albion.xml" />
+  <Include File="pools/Traders/pools-latium.xml" />
+  <Include File="pools/Traders/pools-dlc3.xml" />
 
 
 </ModOps>
+

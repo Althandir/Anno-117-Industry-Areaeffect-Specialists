@@ -1,50 +1,50 @@
 <ModOps>
-  <!-- Item Definition GUID:1600001110 - 1600001116 | LineID:1600001110 - 1600001112  -->
+  <!-- Item Definition GUID:1600001138 - 1600001141 + 1600001142 - 1600001144 | LineID:1600001138 - 1600001140 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>ItemWithBoost</Template>
         <Values>
           <Standard>
-            <GUID>1600001110</GUID>
-            <Name>Specialist AE-Bread-L</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Bread-L.png</IconFilename>
-            <InfoDescription>1600001111</InfoDescription>
+            <GUID>1600001138</GUID>
+            <Name>Specialist AE-Gen-Victuallers-R</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Victuallers-R.png</IconFilename>
+            <InfoDescription>1600001139</InfoDescription>
           </Standard>
           <Effect>
-            <EffectScope>ObjectsInArea</EffectScope>
+            <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600001111</GUID>
+                <GUID>1600001139</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>50235</GUID>
+                <GUID>50606</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Religion</Niche>
-            <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
+            <Niche>Economy</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
             <BarkPool>0</BarkPool> <!-- <GUID>0</GUID> -->
-            <Rarity>Legendary</Rarity>
+            <Rarity>Rare</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600001110</OasisId>
+            <OasisId>1600001138</OasisId>
           </Text>
 
           <ItemWithBoost>
+            <!-- Condition - 6x Wells on Island -->
             <BoostCondition>
               <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
               <Values>
                 <PreConditionList>
-                  <!-- Condition 1 - 6x Shrine of Ceres on Island -->
                   <Condition>
                     <Template>ConditionObjectCount</Template>
                     <Values>
@@ -53,7 +53,7 @@
                         <Amount>6</Amount>
                       </ConditionObjectCount>
                       <ObjectFilter>
-                        <ObjectGUID>82494</ObjectGUID>
+                        <ObjectGUID>71276</ObjectGUID>
                         <ObjectLocations>
                           <Template>LocationFilter</Template>
                           <Values>
@@ -79,10 +79,10 @@
             </BoostCondition>
             <BoostBuffs>
               <Item>
-                <GUID>1600001114</GUID>
+                <GUID>1600001142</GUID>
               </Item>
             </BoostBuffs>
-            <BoostHint>1600001112</BoostHint>
+            <BoostHint>1600001140</BoostHint>
           </ItemWithBoost>
 
         </Values>
@@ -92,39 +92,31 @@
 
   <!-- Buff Definitions-->
   <Group>
-    <!-- Normal Definition -->
+    <!-- BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
       <Asset>
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001111</GUID>
-            <Name>Specialist AE-Bread-L BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Bread-L.png</IconFilename>
+            <GUID>1600001139</GUID>
+            <Name>Specialist AE-Gen-Victuallers-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Victuallers-R.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001110</OasisId>
+            <OasisId>1600001138</OasisId>
           </Text>
           <BuildingUpgrade>
-            <AdditionalFunctionalEffect>1600001112</AdditionalFunctionalEffect>
+            <AdditionalFunctionalEffect>1600001140</AdditionalFunctionalEffect>
           </BuildingUpgrade>
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
           <FactoryUpgrade>
             <ProductivityUpgrade>
-              <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_NonBoosted"/></Value>
-              <Percental>1</Percental>
+              <Value><ModValue Insert="$ProductivityBuff_Generic_Rare_NonBoosted"/></Value>
+              <Percental>0</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
-          <ResidenceUpgrade> <!--Info for Player-->
-            <GoodConsumptionUpgrade>
-              <Item>
-                <ProvidedNeedProduct>2137</ProvidedNeedProduct>
-                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
-              </Item>
-            </GoodConsumptionUpgrade>
-          </ResidenceUpgrade>
         </Values>
       </Asset>
     </ModOp>
@@ -134,16 +126,16 @@
         <Template>Effect</Template>
         <Values>
           <Standard>
-            <GUID>1600001112</GUID>
-            <Name>Specialist AE-Bread-L FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Bread-L.png</IconFilename>
+            <GUID>1600001140</GUID>
+            <Name>Specialist AE-Gen-Victuallers-R FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Victuallers-R.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Adjacency</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600001113</GUID>
+                <GUID>1600001141</GUID>
               </Item>
             </Buffs>
             <Targets>
@@ -155,7 +147,7 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Text>
-            <OasisId>1600001110</OasisId>
+            <OasisId>1600001138</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -166,39 +158,26 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001113</GUID>
-            <Name>Specialist AE-Bread-L FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Bread-L.png</IconFilename>
+            <GUID>1600001141</GUID>
+            <Name>Specialist AE-Gen-Victuallers-R FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Victuallers-R.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001110</OasisId>
+            <OasisId>1600001138</OasisId>
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Happiness>
+              <Health>
                 <AmountOrPercent>
-                  <Value>0.5</Value>
+                  <Value><ModValue Insert="$AttributeBuff_Generic_Rare_NonBoosted"/></Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </Happiness>
-              <Belief>
-                <AmountOrPercent>
-                  <Value>1</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Belief>
+              </Health>
             </AdditionalAttributes>
           </BuildingUpgrade>
-          <ResidenceUpgrade>
-            <GoodConsumptionUpgrade>
-              <Item>
-                <ProvidedNeedProduct>2137</ProvidedNeedProduct>
-                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_NonBoosted"/></AmountInPercent>
-              </Item>
-            </GoodConsumptionUpgrade>
-          </ResidenceUpgrade>
           <Buff>
             <SourceCategory>Adjacency</SourceCategory>
+            <IsStackable>0</IsStackable>
           </Buff>
         </Values>
       </Asset>
@@ -206,39 +185,31 @@
   </Group>
 
   <Group>
-    <!-- Boosted Definition -->
+    <!-- Boosted BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
       <Asset>
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001114</GUID>
-            <Name>Specialist AE-Bread-L Boosted BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Bread-L.png</IconFilename>
+            <GUID>1600001142</GUID>
+            <Name>Specialist AE-Gen-Victuallers-R Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Victuallers-R.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001110</OasisId>
+            <OasisId>1600001138</OasisId>
           </Text>
           <BuildingUpgrade>
-            <AdditionalFunctionalEffect>1600001115</AdditionalFunctionalEffect>
+            <AdditionalFunctionalEffect>1600001143</AdditionalFunctionalEffect>
           </BuildingUpgrade>
-          <Buff>
-            <SourceCategory>Item</SourceCategory>
-          </Buff>
           <FactoryUpgrade>
             <ProductivityUpgrade>
-              <Value><ModValue Insert="$ProductivityBuff_Specific_Legendary_Boosted"/></Value>
+              <Value><ModValue Insert="$ProductivityBuff_Generic_Rare_Boosted"/></Value>
               <Percental>1</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
-          <ResidenceUpgrade> <!--Info for Player-->
-            <GoodConsumptionUpgrade>
-              <Item>
-                <ProvidedNeedProduct>2137</ProvidedNeedProduct>
-                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
-              </Item>
-            </GoodConsumptionUpgrade>
-          </ResidenceUpgrade>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
         </Values>
       </Asset>
     </ModOp>
@@ -248,16 +219,16 @@
         <Template>Effect</Template>
         <Values>
           <Standard>
-            <GUID>1600001115</GUID>
-            <Name>Specialist AE-Bread-L Boosted FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Bread-L.png</IconFilename>
+            <GUID>1600001143</GUID>
+            <Name>Specialist AE-Gen-Victuallers-R Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Victuallers-R.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Adjacency</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600001116</GUID>
+                <GUID>1600001144</GUID>
               </Item>
             </Buffs>
             <Targets>
@@ -269,7 +240,7 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Text>
-            <OasisId>1600001110</OasisId>
+            <OasisId>1600001138</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -280,39 +251,26 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001116</GUID>
-            <Name>Specialist AE-Bread-L Boosted FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Bread-L.png</IconFilename>
+            <GUID>1600001144</GUID>
+            <Name>Specialist AE-Gen-Victuallers-R Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Indu-AE-Pack/AE-Gen-Victuallers-R.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001110</OasisId>
+            <OasisId>1600001138</OasisId>
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Happiness>
+              <Health>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value><ModValue Insert="$AttributeBuff_Generic_Rare_Boosted"/></Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </Happiness>
-              <Belief>
-                <AmountOrPercent>
-                  <Value>2</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Belief>
+              </Health>
             </AdditionalAttributes>
           </BuildingUpgrade>
-          <ResidenceUpgrade>
-            <GoodConsumptionUpgrade>
-              <Item>
-                <ProvidedNeedProduct>2137</ProvidedNeedProduct>
-                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary_Boosted"/></AmountInPercent>
-              </Item>
-            </GoodConsumptionUpgrade>
-          </ResidenceUpgrade>
           <Buff>
             <SourceCategory>Adjacency</SourceCategory>
+            <IsStackable>0</IsStackable>
           </Buff>
         </Values>
       </Asset>
@@ -320,3 +278,9 @@
   </Group>
 
 </ModOps>
+
+
+
+
+
+
