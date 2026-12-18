@@ -14,8 +14,9 @@
   <!-- Rare Specialists -->
   <Group>
     <Include File="items-rare/AE-Animals-R.xml" />
-    <Include File="items-rare/AE-StoneCutter-R.xml" />
+
     <Include File="items-rare/AE-Armories-R.xml" />
+    <Include File="items-rare/AE-Caviar-R.xml" />
     <Include File="items-rare/AE-Chemical-R.xml" />
     <Include File="items-rare/AE-Crafters-R.xml" />
     <Include File="items-rare/AE-Cushion-R.xml" />
@@ -28,14 +29,18 @@
 
     <Include File="items-rare/AE-Headpiece-R.xml" />
     <Include File="items-rare/AE-MatProd-R.xml" />
-    <Include File="items-rare/AE-Caviar-R.xml" />
-
+    <Include File="items-rare/AE-StoneCutter-R.xml" />
   </Group>
 
   <!-- Epic Specialists -->
   <Group>
+    <Include File="items-epic/AE-Bathmilk-E.xml" />
+    <Include File="items-epic/AE-Collar-E.xml" />
     <Include File="items-epic/AE-Fuel-Stack-E.xml" />
     <Include File="items-epic/AE-Goose-E.xml" />
+    <Include File="items-epic/AE-Kalasiris-E.xml" />
+    <Include File="items-epic/AE-OilLamps-E.xml" />
+    <Include File="items-epic/AE-PerfumedOil-E.xml" />
   </Group>
 
   <!-- Legendary Specialists -->
@@ -56,9 +61,12 @@
     <Include File="items-legendary/AE-Gen-Arms-L.xml" />
 
     <Include File="items-legendary/AE-HairWig-L.xml" />
+    <Include File="items-legendary/AE-Kollu-L.xml" />    
     <Include File="items-legendary/AE-Lounger-L.xml" />
     <Include File="items-legendary/AE-LyresSistrum-L.xml" />
     <Include File="items-legendary/AE-Mirror-L.xml" />
+    <Include File="items-legendary/AE-Necklaces-L.xml" />
+    <Include File="items-legendary/AE-OliveOil-L.xml" />
     <Include File="items-legendary/AE-Oyster-L.xml" />
     <Include File="items-legendary/AE-PeltHatPil-L.xml" />
     <Include File="items-legendary/AE-Porridge-L.xml" />
