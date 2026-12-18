@@ -21,7 +21,7 @@
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>152647</GUID>
+                <GUID>152651</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -70,7 +70,7 @@
           <ResidenceUpgrade>
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>151693</ProvidedNeedProduct>
+                <ProvidedNeedProduct>151697</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
@@ -129,9 +129,15 @@
           </Buff>
           <BuildingUpgrade>
             <AdditionalAttributes>
+              <Health>
+                <AmountOrPercent>
+                  <Value>-1</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>              
+              </Health>
               <Money>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>2</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Money>
@@ -146,7 +152,7 @@
           <ResidenceUpgrade>
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>151693</ProvidedNeedProduct>
+                <ProvidedNeedProduct>151697</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>

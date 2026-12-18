@@ -171,7 +171,7 @@
             <AdditionalAttributes>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>1.5</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
@@ -293,7 +293,7 @@
             <AdditionalAttributes>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>3</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>

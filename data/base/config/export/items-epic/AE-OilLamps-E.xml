@@ -21,7 +21,7 @@
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>152648</GUID>
+                <GUID>152731</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -29,7 +29,7 @@
           <Item>
             <Niche>Diplomacy</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>0</BarkPool> 
+            <BarkPool>0</BarkPool>
             <Rarity>Epic</Rarity>
             <Origin>DLC03</Origin>
           </Item>
@@ -70,7 +70,7 @@
           <ResidenceUpgrade>
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
+                <ProvidedNeedProduct>151700</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
@@ -131,7 +131,7 @@
             <AdditionalAttributes>
               <Money>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>2</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Money>
@@ -141,12 +141,18 @@
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
+              <FireSafety>
+                <AmountOrPercent>
+                  <Value>-1</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </FireSafety>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <ResidenceUpgrade>
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
+                <ProvidedNeedProduct>151700</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
@@ -157,5 +163,6 @@
   </Group>
 
 </ModOps>
+
 
 

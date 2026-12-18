@@ -279,7 +279,7 @@
             <AdditionalAttributes>
               <FireSafety>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>1.5</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </FireSafety>

@@ -27,9 +27,9 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Diplomacy</Niche>
+            <Niche>Finance</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>0</BarkPool> 
+            <BarkPool>0</BarkPool>
             <Rarity>Epic</Rarity>
             <Origin>DLC03</Origin>
           </Item>
@@ -131,16 +131,16 @@
             <AdditionalAttributes>
               <Money>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>2</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Money>
-              <Prestige>
+              <Belief>
                 <AmountOrPercent>
                   <Value>2</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </Prestige>
+              </Belief>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <ResidenceUpgrade>
@@ -157,5 +157,6 @@
   </Group>
 
 </ModOps>
+
 
 

@@ -96,6 +96,7 @@
   <Include File="pools/RewardPool/Military-R.xml" />
 
   <Include File="pools/RewardPool/Nature-R.xml" />
+  <Include File="pools/RewardPool/Nature-E.xml" />
   <Include File="pools/RewardPool/Nature-L.xml" />
 
   <Include File="pools/RewardPool/Religion-R.xml" />
@@ -111,3 +112,4 @@
 
 
 </ModOps>
+
