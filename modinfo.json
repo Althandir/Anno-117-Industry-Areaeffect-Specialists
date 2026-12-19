@@ -68,54 +68,67 @@
   {
     "TradePrice_Common":
     {
+      "label": "Tradeprice Common Specialists",
       "default": "3000"
     },
     "TradePrice_Rare":
     {
+      "label": "Tradeprice Rare Specialists",
       "default": "17500"
     },
     "TradePrice_Epic":
     {
+      "label": "Tradeprice Epic Specialists",
       "default": "150000"
     },
     "TradePrice_Legendary":
     {
+      "label": "Tradeprice Legendary Specialists",
       "default": "600000"
     },
     "ConsumptionModifier_Epic":
     {
+      "label": "Consumption Modifier for Epic Specialists",
       "default": "-20.0"
     },
     "ConsumptionModifier_Legendary_NonBoosted":
     {
+      "label": "(Non-Boosted) Consumption Modifier for Legendary Specialists",
       "default": "-15.0"
     },
     "ConsumptionModifier_Legendary_Boosted":
     {
+      "label": "(Boosted) Consumption Modifier for Legendary Specialists",
       "default": "-33.0"
     },
     "ProductivityBuff_Specific_Legendary_NonBoosted":
     {
+      "label": "(Non-Boosted) Productivity Value - Legendary Specialists",
       "default": "0"
     },
     "ProductivityBuff_Specific_Legendary_Boosted":
     {
+      "label": "(Boosted) Productivity Value - Legendary Specialists",
       "default": "0"
     },    
     "ProductivityBuff_Generic_Rare_NonBoosted":
     {
+      "label": "(Non-Boosted) Productivity Value - Rare Specialists",
       "default": "10"
     },
     "ProductivityBuff_Generic_Rare_Boosted":
     {
+      "label": "(Boosted) Productivity Value - Rare Specialists",
       "default": "20"
     },
     "AttributeBuff_Generic_Rare_NonBoosted":
     {
+      "label": "(Non-Boosted) Attribute Value from - Generic Rare Specialists",
       "default": "1"
     },
     "AttributeBuff_Generic_Rare_Boosted":
     {
+      "label": "(Boosted) Attribute Value from - Generic Rare Specialists",
       "default": "1"
     }
   }
